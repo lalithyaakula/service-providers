@@ -31,11 +31,11 @@ A small full-stack project that helps people find local help such as plumbers, e
 
 **SQL result**
 
-![SQL result](screenshots/sql-result.png)
+![SQL result](screenshots/SQL-result.png)
 
 **Bug found in testing**
 
-![Bug](screenshots/bug-01.png)
+![Bug](screenshots/BUG-01.png)
 
 ## 🧰 Tech Stack
 - **Page:** Next.js, React and CSS
