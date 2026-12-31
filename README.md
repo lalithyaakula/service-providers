@@ -1,82 +1,82 @@
-        Service Providers
-        This is a small project that shows service providers as cards. You can search by   name,city or category, and filter by category. All the data is sample data.
+🛠️ SERVICE PROVIDERS
+Local Service Directory with Search and Category Filter
 
-        I used Next.js for the page and Node.js with Express for the API.
-
-        Project folders
-
-        backend has the API and the 10 sample providers.
-
-        frontend has the page, the components and the styles.
-
-        sql has the query that counts providers in each city.
-
-        screenshots has the Postman, SQL and bug screenshots.
-
-        TESTING.md has the test cases and the bug report.
-
-        How to run
-
-        You need Node.js 20.9 or newer. Open two terminals.
+A small full-stack project that helps people find local help such as plumbers, electricians and cleaners. A Next.js page shows providers as cards, and a Node.js API handles search and filtering. All data is sample data.
 
 
-        PROJECT STRUCTURE
+📸 SCREENSHOTS
+![Home page](screenshots/page.png)
 
-            service-providers
-            │
-            ├── backend
-            │   ├── data
-            │   │   └── providers.js          → 10 sample providers
-            │   ├── server.js                 → API code
-            │   └── package.json
-            │
-            ├── frontend
-            │   ├── app
-            │   │   ├── page.js               → main page
-            │   │   ├── layout.js             → page layout
-            │   │   └── globals.css           → page styles
-            │   ├── components
-            │   │   ├── Filters.js            → search and category filter
-            │   │   └── ProviderCard.js       → one provider card
-            │   └── package.json
-            │
-            ├── sql
-            │   └── providers_by_city.sql     → providers in each city
-            │
-            ├── screenshots                   → Postman, SQL and bug images
-            ├── README.md                     → project details
-            └── TESTING.md                    → test cases and bug report
+![All providers](screenshots/1-all.png)
 
-        In the first terminal:
+![Category filter](screenshots/2-category_search.png)
 
-            cd backend
-            npm install
-            npm start
+![Search](screenshots/3-search.png)
 
-        In the second terminal:
+![No match](screenshots/4-no-match.png)
 
-            cd frontend
-            npm install
-            npm run dev
+![Categories](screenshots/5-categories.png)
 
-        Then open http://localhost:3000 in the browser.
+![SQL result](screenshots/sql-result.png)
 
-        API addresses (the API runs on http://localhost:4000)
-
-        /api/providers shows all 10 providers.
-
-        /api/providers?q=pune searches by name, city or category.
-
-        /api/providers?category=Plumbing filters by category.
-
-        /api/categories shows the list of categories.
+![Bug](screenshots/bug-01.png)
 
 
-        HOW IT WORKS
-            User → Next.js page → Node.js API → sample data
-            User ← provider cards ← JSON response
 
-        Where I used AI  - I used Claude to generate the code and for writing the test cases,i wrote the SQL Query and checked the Query.  I have tested the test cases. I ran the project, tested it and took the screenshots myself .
+🧰 TECH STACK
+Page: Next.js, React and CSS
+API: Node.js, Express and CORS
+Query: SQL (SQLite)
+Testing: Postman and manual testing
 
-        What I would improve
-        Search with more than one word, a real database, pagination and automated tests.
+
+🧠 ARCHITECTURE
+The page runs on port 3000 and shows the cards.
+The API runs on port 4000, filters 10 sample providers and returns JSON.
+There is no database behind the API.
+
+
+🔄 PROCESS FLOW
+1. The user types a search or picks a category.
+2. The page sends it to the API.
+3. The API keeps only the matching providers.
+4. The page shows the cards, or "No providers found."
+
+
+📂 PROJECT STRUCTURE
+service-providers
+│
+├── backend
+│   ├── data/providers.js         10 sample providers
+│   └── server.js                 API routes
+├── frontend
+│   ├── app                       page, layout and styles
+│   └── components                Filters and ProviderCard
+├── sql/providers_by_city.sql     providers in each city
+├── screenshots                   project images
+├── TESTING.md                    test cases and bug report
+└── README.txt                    project details
+
+
+🚀 SETUP INSTRUCTIONS
+You need Node.js 20.9 or newer. Open two terminals.
+Terminal 1
+    cd backend
+    npm install
+    npm start
+Terminal 2
+    cd frontend
+    npm install
+    npm run dev
+Then open http://localhost:3000
+
+🔌 API ENDPOINTS
+/api/providers                      all 10 providers
+/api/providers?q=pune               search by name, city or category
+/api/providers?category=Plumbing    filter by category
+/api/categories                     list of categories
+
+
+🌱 FUTURE IMPROVEMENTS
+
+Search with more than one word, a real database, pagination and automated tests.
